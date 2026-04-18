@@ -1,0 +1,86 @@
+# ── Secrets & Environment ────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.eggs/
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+dist/
+build/
+
+# uv
+.uv_cache/
+
+# ── Node / Frontend ──────────────────────────────────────────────────
+node_modules/
+.pnp/
+.pnp.js
+.yarn/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.next/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ── Civitas-spezifisch ───────────────────────────────────────────────
+# Generierte Assets — groß, nicht reproducible durch Code allein
+data/generated/
+data/saves/
+data/cache/
+
+# LLM-Prompt-Logs (können PII enthalten)
+data/cognition_logs/*.jsonl
+
+# Modell-Downloads — sollen nie ins Repo
+models/
+*.gguf
+*.safetensors
+*.mlx
+
+# ── Docker / OrbStack ────────────────────────────────────────────────
+# Volumes sind named, aber falls bind mounts benutzt werden:
+infrastructure/compose/volumes/
+
+# ── Build/CI Artefakte ───────────────────────────────────────────────
+*.log
+coverage.xml
+junit.xml
+.agent-workspace/
+
+# ── Temp ─────────────────────────────────────────────────────────────
+tmp/
+temp/
+*.tmp.claude/

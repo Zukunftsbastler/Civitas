@@ -1,0 +1,112 @@
+[project]
+name = "civitas"
+version = "0.0.0"
+description = "Emergente Stadtsimulation mit LLM-Bewohnern"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+# Root-Package installiert nichts — es ist nur der Workspace-Root.
+dependencies = []
+
+[tool.uv.workspace]
+members = [
+    "services/common",
+    "services/simworld",
+    "services/chronicler",
+    "services/godmode",
+    "services/portraitist",
+    "services/composer",
+    "services/voicewright",
+    "services/observer",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "ruff>=0.8.0",
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=6.0",
+    "hypothesis>=6.120",
+    "pre-commit>=4.0",
+]
+
+# ── Ruff ─────────────────────────────────────────────────────────────
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["services"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "F",    # pyflakes
+    "I",    # isort
+    "N",    # pep8-naming
+    "UP",   # pyupgrade
+    "B",    # flake8-bugbear
+    "C4",   # flake8-comprehensions
+    "SIM",  # flake8-simplify
+    "RUF",  # ruff-specific
+    "ANN",  # flake8-annotations
+    "ASYNC",# flake8-async
+    "S",    # flake8-bandit
+    "PL",   # pylint
+    "PT",   # flake8-pytest-style
+]
+ignore = [
+    "ANN401",  # Any-types sind manchmal nötig
+    "PLR0913", # too-many-arguments — DI-Funktionen brauchen das
+    "S101",    # asserts sind in Tests ok
+]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S", "ANN", "PLR"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+# ── mypy ─────────────────────────────────────────────────────────────
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["esper.*", "nats.*"]
+ignore_missing_imports = true
+
+# ── Pytest ───────────────────────────────────────────────────────────
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = [
+    "--strict-markers",
+    "--strict-config",
+    "-ra",
+]
+asyncio_mode = "auto"
+testpaths = ["services"]
+python_files = ["test_*.py"]
+markers = [
+    "integration: integration tests (require running docker-compose)",
+    "requires_llm: tests that need a running mlx_lm.server",
+    "slow: tests that run longer than 5 seconds",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["services"]
+omit = ["*/tests/*", "*/migrations/*"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]

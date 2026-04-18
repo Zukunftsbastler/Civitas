@@ -1,0 +1,1 @@
+"""civitas_common — geteilte Types, Events, Config für alle Services."""

@@ -1,0 +1,89 @@
+# Civitas — Infrastruktur-Container
+#
+# Nur zustandshaltende Dienste. Alle ML-Modelle laufen nativ auf macOS,
+# siehe docs/adr/0002-native-ml-runtime.md.
+#
+# Start: ../scripts/up.sh  (oder `docker compose up -d` aus diesem Verzeichnis)
+
+name: civitas
+
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: civitas-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-civitas}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-civitas}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-civitas} -d ${POSTGRES_DB:-civitas}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: civitas-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "512mb", "--maxmemory-policy", "allkeys-lru"]
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: civitas-qdrant
+    ports:
+      - "${QDRANT_HTTP_PORT:-6333}:6333"
+      - "${QDRANT_GRPC_PORT:-6334}:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      # Qdrant hat keinen spezifischen healthz-Endpoint, aber /readyz funktioniert
+      test: ["CMD-SHELL", "wget --spider --quiet http://localhost:6333/readyz || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  nats:
+    image: nats:2.10-alpine
+    container_name: civitas-nats
+    # JetStream aktivieren, Storage ins Volume
+    command: ["-js", "-sd", "/data", "-m", "8222"]
+    ports:
+      - "${NATS_PORT:-4222}:4222"   # Client-Protokoll
+      - "8222:8222"                  # HTTP Monitoring
+    volumes:
+      - nats_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider --quiet http://localhost:8222/healthz || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    name: civitas_postgres_data
+  redis_data:
+    name: civitas_redis_data
+  qdrant_data:
+    name: civitas_qdrant_data
+  nats_data:
+    name: civitas_nats_data
+
+# Kein custom network nötig — default bridge reicht, Services finden
+# sich per Servicename (postgres, redis, qdrant, nats).
