@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Civitas — Debug</title>
+  <style>
+    body { font-family: monospace; background: #111; color: #ccc; padding: 2rem; }
+    h1   { color: #7ec8e3; }
+    .check { margin: 0.4rem 0; }
+    .ok  { color: #6fcf97; }
+    .err { color: #eb5757; }
+    .pending { color: #888; }
+  </style>
+</head>
+<body>
+  <h1>Civitas M0 — Health Status</h1>
+  <div id="checks"></div>
+  <script type="module">
+    const endpoints = [
+      { label: "gateway",  url: "/healthz" },
+      { label: "simworld", url: "/api/healthz" },
+      { label: "observer", url: "http://localhost:8003/healthz" },
+    ];
+
+    const container = document.getElementById("checks");
+
+    for (const { label, url } of endpoints) {
+      const el = document.createElement("div");
+      el.className = "check pending";
+      el.textContent = `⏳ ${label} (${url})`;
+      container.appendChild(el);
+
+      fetch(url)
+        .then((r) => r.json())
+        .then((data) => {
+          el.className = "check ok";
+          el.textContent = `✓ ${label} — ${JSON.stringify(data)}`;
+        })
+        .catch((e) => {
+          el.className = "check err";
+          el.textContent = `✗ ${label} — ${e.message}`;
+        });
+    }
+  </script>
+</body>
+</html>

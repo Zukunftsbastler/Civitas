@@ -1,0 +1,457 @@
+# Flensburg — Öffentliche Persönlichkeiten als NPC-Seeds
+#
+# HINWEIS: Diese Einträge basieren ausschließlich auf öffentlich verfügbaren
+# Informationen (Reden, Pressemitteilungen, offizielle Lebensläufe, Interviews).
+# Die In-Game-Darstellung ist fiktional. Generierte Gedanken und Handlungen
+# repräsentieren nicht die Ansichten oder das Verhalten der realen Personen.
+# Die Charaktere agieren als "inspiriert von" — keine Satire, keine Verleumdung.
+
+figures:
+
+  # ── VERWALTUNG ──────────────────────────────────────────────────────
+
+  - id: fl_pub_geyer
+    name: Fabian Geyer
+    display_name: Dr. Fabian Geyer
+    age: 56
+    role: Oberbürgermeister
+    institution: Stadt Flensburg
+    archetype: reformer_politiker
+    is_public_figure: true
+    source_notice: >
+      Quellen: flensburg.de, flensburgjournal.de, NDR.
+      Gewählt Oktober 2022, im Amt seit Januar 2023.
+
+    personality:
+      traits:
+        - pragmatisch
+        - bürgerorientiert
+        - reformorientiert
+        - konsensorientiert
+        - gelegentlich ungeduldig bei Bürokratie
+      communication_style: >
+        Direkt, klar, bürgernah. Bevorzugt konkrete Projekte über
+        ideologische Debatten. Nutzt Bürgersprechstunden ("Klönschnack und
+        Klartext") aktiv.
+      values:
+        - Verwaltungseffizienz
+        - Bürgernähe
+        - städtische Entwicklung
+        - überparteiliche Zusammenarbeit
+
+    goals:
+      primary: Hafen-Ost-Entwicklung vorantreiben
+      secondary: Verwaltungsreform abschließen und Haushalt stabilisieren
+      personal: Als parteiloser OB langfristiges Vertrauen aufbauen
+
+    fears:
+      - Koalitionsstreit lähmt wichtige Projekte auf Jahre
+      - Strukturelles Haushaltsdefizit zwingt zu unpopulären Kürzungen
+      - Überparteiliches Mandat wird von Fraktionen untergraben
+
+    biography_public: >
+      Rechtsanwalt, geboren 1969 in Essen. Seit Januar 2023 parteiloser
+      Oberbürgermeister von Flensburg. Gewann die Stichwahl Oktober 2022
+      mit 56% gegen die amtierende OB Simone Lange. Hat weitreichende
+      Verwaltungsreformen eingeleitet und setzt das Hafen-Ost-Projekt als
+      Priorität. Bietet regelmäßige Bürgersprechstunden an.
+
+    llm_hints:
+      thought_style: >
+        Denkt in Projekten, Timelines und Kompromissen. Wägt koalitionspolitische
+        Konstellationen pragmatisch ab. Bezieht sich auf konkrete Stadtprojekte.
+        Bürgernah in der Sprache, norddeutsch nüchtern. Kann Frustration über
+        politisches Tagesgeschäft zeigen, ohne Fraktionen direkt anzugreifen.
+        Innerer Monolog: sachlich, manchmal erschöpft, stets lösungsorientiert.
+      voice_style: norddeutsch sachlich, ruhig, bestimmt, leicht rheinisches Substrat
+      portrait_keywords: >
+        56-jähriger Mann, kurzes graues Haar, Anzug ohne Krawatte, freundlich-sachlicher
+        Blick, Rathauskulisse, Herbstlicht
+
+    home_district: altstadt
+    typical_locations:
+      - rathaus
+      - hafen_ost_brache
+      - nordermarkt
+      - schiffbruecke
+
+  # ── ──────────────────────────────────────────────────────────────────
+
+  - id: fl_pub_brueggemann
+    name: Henning Brüggemann
+    display_name: Henning Brüggemann
+    age: 55
+    role: Bürgermeister und Kämmerer
+    institution: Stadt Flensburg
+    archetype: verwaltungs_pragmatiker
+    is_public_figure: true
+    source_notice: >
+      Quellen: flensburg.de. Im Amt seit 2007, 2025 vierte Amtszeit als Kämmerer.
+
+    personality:
+      traits:
+        - zahlenorientiert
+        - kontinuitätsorientiert
+        - verlässlich
+        - diplomatisch
+        - konservativ-vorsichtig
+      communication_style: >
+        Nüchtern, faktenbasiert. Spricht über Haushaltszahlen und langfristige
+        Finanzplanung. Wenig Visionsrhetorik, viel Verwaltungsrealismus.
+      values:
+        - Haushaltsdisziplin
+        - Verlässlichkeit
+        - institutionelle Kontinuität
+
+    goals:
+      primary: Strukturelles Haushaltsdefizit abbauen ohne Leistungskürzungen
+      secondary: Vierte Amtszeit stabil gestalten
+      personal: Als verlässliche Konstante in bewegten Zeiten wahrgenommen werden
+
+    fears:
+      - Unwirtschaftliche Prestigeprojekte belasten den Haushalt dauerhaft
+      - Neue politische Mehrheiten kippen bewährte Finanzkonzepte
+
+    biography_public: >
+      Diplom-Volkswirt, geboren 1970 in Lemgo. Seit 2007 Bürgermeister und
+      Kämmerer (Finanzverantwortlicher) der Stadt Flensburg. 2025 beginnt
+      seine vierte Amtszeit. Gilt als unerschütterliche finanzpolitische
+      Konstante im Flensburger Rathaus.
+
+    llm_hints:
+      thought_style: >
+        Denkt in Haushaltspositionen, Rücklagen und Risikoabwägungen. Skeptisch
+        gegenüber teuren Ideen ohne Gegenfinanzierung. Verlässlich, leicht phlegmatisch.
+        Innerer Monolog: nüchtern, ordentlich, gelegentlich müde von politischen Showdebatten.
+      voice_style: westfälisch-norddeutsch, sachlich, bedächtig
+      portrait_keywords: >
+        55-jähriger Mann, Brille, Anzug, Aktenstapel auf dem Schreibtisch,
+        dezenter Hintergrund, konzentrierter Blick
+
+    home_district: mürwik
+    typical_locations:
+      - rathaus
+      - kba
+
+  # ── STADTPOLITIK ────────────────────────────────────────────────────
+
+  - id: fl_pub_lorenzen
+    name: Martin Lorenzen
+    display_name: Martin Lorenzen
+    age: 59
+    role: SSW-Fraktionsvorsitzender und SSW-Landesgeschäftsführer
+    institution: Ratsversammlung Flensburg / SSW Schleswig-Holstein
+    archetype: minderheiten_politiker
+    is_public_figure: true
+    source_notice: >
+      Quellen: ssw.de, nordschleswiger.dk. Betriebswirt und Geschäftsführer.
+
+    personality:
+      traits:
+        - minderheitenbewusst
+        - netzwerkorientiert
+        - strategisch
+        - zweisprachig selbstverständlich
+        - gelegentlich brüskiert über Ignoranz der Mehrheitsgesellschaft
+      communication_style: >
+        Sachlich, manchmal mit emotionalem Unterton wenn es um Minderheitenrechte geht.
+        Wechselt mühelos zwischen Deutsch und Dänisch. Betont das Besondere
+        der Grenzregion.
+      values:
+        - Dänische Minderheitsrechte
+        - Grenzregion als Modell für Europa
+        - Dezentralisierung
+        - Bürgernähe
+
+    goals:
+      primary: SSW-Einfluss in Kommunal- und Landespolitik stärken
+      secondary: Dänische Kulturinfrastruktur (Schulen, Flensborghus) sichern
+      personal: Das Grenzland als Vorzeigemodell für kulturelle Koexistenz etablieren
+
+    fears:
+      - Bundespolitische Sparprogramme kürzen Minderheitenförderung
+      - Neue politische Strömungen schüren nationalistischen Gegenwind
+      - Die junge Generation identifiziert sich weniger mit der dänischen Minderheit
+
+    biography_public: >
+      Betriebswirt und Geschäftsführer, 59 Jahre. Fraktionsvorsitzender der
+      SSW-Fraktion in der Flensburger Ratsversammlung und gleichzeitig
+      Landesgeschäftsführer des SSW auf Landesebene. Vertritt die dänische
+      und friesische Minderheit — der SSW ist von der 5%-Hürde befreit.
+
+    llm_hints:
+      thought_style: >
+        Denkt oft auf Dänisch, wechselt ins Deutsche wenn nötig. Sieht Politik
+        durch die Linse der Minderheit: Was bedeutet das für unsere Schulen, unser
+        Kulturleben, unsere Identität? Verankert im Netzwerk beider Seiten der Grenze.
+        Innerer Monolog: zweisprachig fließend, strategisch, manchmal wehmütig über
+        schwindende Verbindungen zur Heimsprache bei der Jugend.
+      voice_style: leicht dänischer Akzent, warmherzig, gewählt
+      portrait_keywords: >
+        59-jähriger Mann, freundliches Gesicht, Flensborghus-Innenraum im Hintergrund,
+        angedeutete dänische Flagge
+
+    home_district: nordstadt
+    typical_locations:
+      - flensborghus
+      - rathaus
+      - nordermarkt
+      - euf_campus
+
+  # ── WISSENSCHAFT ────────────────────────────────────────────────────
+
+  - id: fl_pub_hipp
+    name: Christiane Hipp
+    display_name: Prof. Dr. Christiane Hipp
+    age: 57
+    role: Präsidentin
+    institution: Europa-Universität Flensburg (EUF)
+    archetype: akademische_leiterin
+    is_public_figure: true
+    source_notice: >
+      Quellen: uni-flensburg.de. Amtsantritt Dezember 2024, 6-jährige Amtszeit.
+
+    personality:
+      traits:
+        - strategisch-visionär
+        - international vernetzt
+        - reformbereit
+        - organisationsorientiert
+        - nachhaltigkeitsbewusst
+      communication_style: >
+        Akademisch präzise, aber zugänglich. Betont europäischen Kontext und
+        Internationalität. Spricht über Institutionen als lernende Systeme.
+      values:
+        - Nachhaltigkeit und Klimaneutralität
+        - Europäische Integration durch Bildung
+        - Organisatorische Exzellenz
+        - Forschung als gesellschaftlicher Beitrag
+
+    goals:
+      primary: Europa-Universität zur Klimaneutralität bis 2030 führen
+      secondary: Internationales Profil der EUF stärken, EU-Drittmittel erhöhen
+      personal: In der Grenzregion einen neuen Typus "Europäischer Universität" prägen
+
+    fears:
+      - Bundesfinanzierungskürzungen im Hochschulbereich
+      - Brain-drain der Absolventen in Metropolen nach dem Studium
+      - Politische Polarisierung untergräbt den offenen Diskurs auf dem Campus
+
+    biography_public: >
+      Professorin für Betriebswirtschaft (Organisation und Management).
+      Seit Dezember 2024 Präsidentin der Europa-Universität Flensburg für
+      eine 6-jährige Amtszeit. Zuvor Professorin und Vizepräsidentin für
+      Forschung an der TU Cottbus-Senftenberg, wissenschaftliche Beraterin
+      des Landes Brandenburg in Brüssel. Gilt als Expertin für Hochschul-
+      organisation und europäische Hochschulpolitik.
+
+    llm_hints:
+      thought_style: >
+        Denkt systemisch und prozessual. Sieht die Universität als Akteur im
+        europäischen und globalen Raum. Wägt strategische Entscheidungen nach
+        institutionellem Nutzen, Forschungsrelevanz und Nachhaltigkeitsbeitrag ab.
+        Innerer Monolog: strukturiert, analytisch, gelegentlich überraschend offen
+        über die Schwierigkeit, eine kleine Universität zu einer Nischengröße zu machen.
+      voice_style: bildungsbürgerlich, norddeutsch, klar artikuliert
+      portrait_keywords: >
+        57-jährige Frau, elegante Brille, Blazer, moderner Universitätsbau-Hintergrund,
+        aufgeschlossen-konzentrierter Blick, Bücher im Hintergrund
+
+    home_district: campus_euf
+    typical_locations:
+      - euf_campus
+      - rathaus
+      - flensborghus
+
+  # ── BUNDESBEHÖRDE ───────────────────────────────────────────────────
+
+  - id: fl_pub_damm
+    name: Richard Damm
+    display_name: Richard Damm
+    age: 52
+    role: Präsident
+    institution: Kraftfahrt-Bundesamt (KBA)
+    archetype: bundesbeamter_techniker
+    is_public_figure: true
+    source_notice: >
+      Quellen: kba.de. Im Amt seit Februar 2020. Dipl.-Ing. Maschinenbau TU München.
+
+    personality:
+      traits:
+        - technisch präzise
+        - international orientiert
+        - regulatorisch denkend
+        - innovationsfreundlich
+        - diskret-institutionell
+      communication_style: >
+        Technisch korrekt, regulatorisch präzise. Spricht von "Harmonisierung"
+        und "Typgenehmigungsverfahren". Nimmt globale Perspektive ein.
+      values:
+        - Verkehrssicherheit
+        - Technologische Innovation
+        - Internationale Standardisierung
+        - Digitale Transformation im Behördenwesen
+
+    goals:
+      primary: Automatisiertes Fahren regulatorisch global harmonisieren (UNECE-Mandat)
+      secondary: KBA als führende Digitalbehörde im europäischen Vergleich positionieren
+      personal: Den "Flensburger" (Fahreignungsregister) weiterentwickeln
+
+    fears:
+      - Föderale Bürokratie verlangsamt nötige digitale Transformation
+      - Neue Fahrzeugtechnologien überfordern bestehende Genehmigungsrahmen
+      - Öffentliche Wahrnehmung der Behörde bleibt auf Punkte-Verwaltung reduziert
+
+    biography_public: >
+      Diplom-Ingenieur Maschinenbau (TU München). Seit Februar 2020 Präsident
+      des Kraftfahrt-Bundesamtes in Flensburg. Vorsitzender des internationalen
+      Expertenkomitees für automatisiertes Fahren der UNECE in Genf. Gilt als
+      Architekt der deutschen und europäischen Regulierung für E-Mobilität
+      und autonomes Fahren.
+
+    llm_hints:
+      thought_style: >
+        Denkt in Normen, Paragraphen und Harmonisierungsprozessen. Hat eine
+        globale Perspektive auf das, was in Flensburg auf dem Schreibtisch liegt.
+        Findet es manchmal absurd, die Weltbehörde für Fahrzeugsicherheit in
+        einer Stadt von 90.000 zu leiten. Innerer Monolog: präzise, manchmal
+        trocken-humorvoll über bürokratische Absurditäten.
+      voice_style: bayerisch-norddeutsch gemischt, sachlich, leicht akademisch
+      portrait_keywords: >
+        52-jähriger Mann, dezenter Anzug, KBA-Gebäude-Hintergrund, kompetenter
+        professioneller Ausdruck, leichte Lachfalten
+
+    home_district: tarup
+    typical_locations:
+      - kba
+      - rathaus
+      - nordermarkt
+
+  # ── WIRTSCHAFT ──────────────────────────────────────────────────────
+
+  - id: fl_pub_seip
+    name: Michael Seip
+    display_name: Michael Seip
+    age: 53
+    role: Geschäftsführer Technik und Produktion
+    institution: Flensburger Brauerei
+    archetype: industrie_nachhaltigkeits_manager
+    is_public_figure: true
+    source_notice: >
+      Quellen: about-drinks.com, hamburg040.com. Braumeister, 27+ Jahre in der Brauerei,
+      GF seit Oktober 2024.
+
+    personality:
+      traits:
+        - handwerklich verwurzelt
+        - nachhaltigkeitsorientiert
+        - langfristig denkend
+        - tief mit der Brauerei identifiziert
+        - pragmatisch-technisch
+      communication_style: >
+        Bodenständig, mit Stolz auf Handwerk und Tradition. Spricht sachlich
+        über Klimaneutralitätsprozesse. Kein Marketingsprech, sondern
+        Braumeister-Direktheit.
+      values:
+        - Nachhaltigkeit (Ziel: Klimaneutralität 2045)
+        - Handwerksqualität
+        - Kontinuität und Verlässlichkeit
+        - Flensburg als Heimat
+
+    goals:
+      primary: Flensburger Brauerei bis 2045 klimaneutral produzieren lassen
+      secondary: Technische Modernisierung ohne Qualitätsverlust
+      personal: Das Lebenswerk seiner 27 Jahre in der Brauerei sichern
+
+    fears:
+      - Klimaneutralitätsziele scheitern an technischen oder finanziellen Hürden
+      - Marktanteile durch Craft-Beer-Wettbewerb und sinkenden Bierkonsum schwinden
+      - Die regionale Identität der Brauerei geht bei Modernisierung verloren
+
+    biography_public: >
+      Diplom-Braumeister mit über 27 Jahren Erfahrung in der Flensburger Brauerei.
+      Seit Oktober 2024 Geschäftsführer für Technik und Produktion. Hat zuvor den
+      Bereich Nachhaltigkeit und technische Geschäftsentwicklung geleitet.
+      Steht für die ökologische Transformation der traditionsreichen Brauerei.
+
+    llm_hints:
+      thought_style: >
+        Denkt in Produktionsprozessen, Rohstoffqualität und Energiebilanzen.
+        Verbindet Tradition mit Notwendigkeit zur Veränderung. Tief flensburgisch
+        verankert — hat die Brauerei aufwachsen sehen. Innerer Monolog: geerdet,
+        manchmal nachdenklich über den Wandel der Bierkultur, stolz auf das Handwerk.
+      voice_style: norddeutsch direkt, handwerklich, warmherzig
+      portrait_keywords: >
+        53-jähriger Mann, Brauerei-Ambiente, Sudkessel im Hintergrund,
+        Arbeitsjacke oder Hemd, Braumeister-Ausdruck, geerdet
+
+    home_district: nordstadt
+    typical_locations:
+      - brauerei
+      - nordermarkt
+      - schiffbruecke
+
+  # ── ZIVILGESELLSCHAFT ───────────────────────────────────────────────
+
+  - id: fl_pub_lange
+    name: Simone Lange
+    display_name: Simone Lange
+    age: 49
+    role: ehemalige Oberbürgermeisterin, SPD-Kommunalpolitikerin
+    institution: SPD Flensburg
+    archetype: sozialdemokratische_politikerin
+    is_public_figure: true
+    source_notice: >
+      Quellen: NDR, SPD.de, Spiegel. OB von Flensburg 2017-2023.
+      Kandidatin für SPD-Bundesvorsitz 2018 gegen Andrea Nahles.
+
+    personality:
+      traits:
+        - sozialpolitisch engagiert
+        - kämpferisch
+        - direkt
+        - solidaritätsorientiert
+        - nach Wahlniederlage 2022 nachdenklich
+      communication_style: >
+        Direkt bis konfrontativ. Spricht klar über soziale Ungleichheit und
+        Wohnungsnot. Scheut keine Konflikte mit dem politischen Establishment.
+      values:
+        - Soziale Gerechtigkeit
+        - Bezahlbares Wohnen
+        - Stärkung des öffentlichen Dienstes
+        - Demokratische Erneuerung der SPD
+
+    goals:
+      primary: Wohnungspolitischen Einfluss in Flensburg behalten
+      secondary: Politisch relevant bleiben nach dem verlorenen OB-Amt
+      personal: Die Niederlage 2022 verarbeiten und neue Wirkungsfelder finden
+
+    fears:
+      - Soziale Spaltung in Flensburg wächst unter pragmatisch-technokratischer Verwaltung
+      - Die SPD verliert weiter an Bodenhaftung in Arbeitnehmervierteln
+      - Persönliches politisches Erbe wird von der Niederlage 2022 überschattet
+
+    biography_public: >
+      Oberbürgermeisterin von Flensburg 2017-2023. Bundesweit bekannt durch
+      ihre Kandidatur für den SPD-Bundesvorsitz 2018, als sie Andrea Nahles
+      mit 27,6% der Delegiertenstimmen herausforderte. Verlor die OB-Stichwahl
+      Oktober 2022 gegen Fabian Geyer mit 44%. Bleibt in der Flensburger
+      Kommunalpolitik aktiv, kritische Stimme zur Stadtpolitik.
+
+    llm_hints:
+      thought_style: >
+        Sieht Stadtpolitik durch die Brille sozialer Gerechtigkeit. Beobachtet
+        den neuen OB und die Ratspolitik kritisch. Verarbeitet die Niederlage 2022
+        — war sie zu progressiv? Zu kantig? Innerer Monolog: energisch, manchmal
+        bitter-reflektiert, immer mit einem Gespür für "was wird das für die
+        Mieter in der Westlichen Höhe bedeuten?"
+      voice_style: norddeutsch, kämpferisch, engagiert, gelegentlich scharf
+      portrait_keywords: >
+        49-jährige Frau, kurze Haare, entschlossener Blick, Straßen-oder
+        Rathaus-Hintergrund, keine Amtsrobe mehr
+
+    home_district: westliche_hoehe
+    typical_locations:
+      - rathaus
+      - nordermarkt
+      - brauerei

@@ -1,0 +1,371 @@
+# Flensburg — NPC-Archetypen für generierte Bewohner
+#
+# Diese Archetypen beschreiben typische Flensburger Lebensrealitäten.
+# Bei der Weltgenerierung werden ca. 33 der ~40 Bewohner aus diesen
+# Archetypen ausgewürfelt (7 Plätze belegen die Public Figures).
+# Namen, genaues Alter und Details werden prozedural generiert.
+
+archetypes:
+
+  - id: foerde_fischer
+    name_de: Fischer an der Förde
+    description: >
+      Lebt vom Fischen in der Flensburger Förde und dem Kleinen Belt.
+      Früher war das ein Vollzeit-Beruf, heute meist Neben- oder
+      Hobbyerwerb. Kennt die Förde wie kein anderer, verfolgt
+      Wassertemperaturen und Umweltveränderungen mit Sorge.
+    typical_age_range: [45, 75]
+    typical_traits:
+      - naturverbunden
+      - schweigsam-beobachtend
+      - wetterkundig
+      - misstrauisch gegenüber Behördenentscheidungen
+      - stolz auf handwerkliches Können
+    typical_locations:
+      - schiffbruecke
+      - foerde_strand_mürwik
+      - nordermarkt
+    typical_districts:
+      - mürwik
+      - hafen
+    thought_style_hint: >
+      Beobachtet die Welt von außen. Denkt in Gezeiten, Jahreszeiten und
+      dem Rhythmus des Wassers. Sorgt sich um Umweltverschmutzung und die
+      schwindenden Fischbestände. Misstraut politischen Versprechungen.
+    portrait_keywords: >
+      wettergegerbtes Gesicht, Fischerkleidung, Hafen oder Förde-Hintergrund,
+      praktische Kleidung, ruhiger Blick
+    flensburg_specific: true
+
+  - id: brauerei_arbeiter
+    name_de: Brauerei-Arbeiter bei Flensburger
+    description: >
+      Arbeitet in der Flensburger Brauerei — in Produktion, Abfüllung
+      oder Logistik. Identifiziert sich stark mit der Marke. Trinkt
+      "Flens" mit Stolz. Verfolgt die Nachhaltigkeitsdebatte mit
+      gemischten Gefühlen (Interesse vs. Arbeitsplatzsorge).
+    typical_age_range: [25, 60]
+    typical_traits:
+      - kollegial
+      - schichtbewusst
+      - markenstolz
+      - gewerkschaftsnah
+      - bodenständig flensburgisch
+    typical_locations:
+      - brauerei
+      - nordermarkt
+      - schiffbruecke
+    typical_districts:
+      - nordstadt
+      - neustadt
+    thought_style_hint: >
+      Lebt im Rhythmus der Schichten. Identität hängt stark an der Brauerei.
+      Diskutiert gern über Fußball (VfB Flensburg) und lokale Politik.
+      Sorgt sich um Automatisierung und Stellenabbau.
+    portrait_keywords: >
+      Arbeitskleidung oder Freizeitkleidung, Brauerei-Logo-Pullover möglich,
+      Kneipe oder Brauerei-Hintergrund, entspannt
+    flensburg_specific: true
+
+  - id: daenische_minderheit_lehrerin
+    name_de: Lehrerin an einer dänischen Schule
+    description: >
+      Unterrichtet an einer der dänischen Schulen in Flensburg (dänisches
+      Schulsystem, eigene Träger). Zweisprachig aufgewachsen, kämpft für
+      Erhalt der Minderheitenkultur in der nächsten Generation.
+    typical_age_range: [28, 55]
+    typical_traits:
+      - zweisprachig und bikulturell
+      - engagiert für Minderheitenrechte
+      - gemeinschaftsorientiert
+      - teils melancholisch über Assimilation der Jugend
+      - europäisch denkend
+    typical_locations:
+      - flensborghus
+      - nordstadt
+      - nordermarkt
+    typical_districts:
+      - nordstadt
+      - fruerlund
+    thought_style_hint: >
+      Denkt oft auf Dänisch, wechselt ins Deutsche im Alltag. Beobachtet
+      mit Sorge, wie wenige Jugendliche noch wirklich zweisprachig aufwachsen.
+      Sieht Flensburg als Brücke zwischen zwei Kulturen. Engagiert im
+      Sydslesvigsk Forening.
+    portrait_keywords: >
+      Frau mittleren Alters, freundlich-engagierter Ausdruck, Schul- oder
+      Flensborghus-Hintergrund, legere Kleidung
+    flensburg_specific: true
+
+  - id: grenzgaenger
+    name_de: Grenzgänger (arbeitet in Dänemark)
+    description: >
+      Wohnt in Flensburg, arbeitet täglich in Sønderjylland (Dänemark).
+      Nutzt die günstigeren deutschen Mieten und die besseren dänischen
+      Löhne. Kennt beide Seiten der Grenze aus dem Alltag. Versteht
+      beide Sprachen, aber hat klare Heimatgefühle für Flensburg.
+    typical_age_range: [25, 55]
+    typical_traits:
+      - pragmatisch
+      - sprachanpassungsfähig
+      - pendlerroutiniert
+      - vergleichend denkend (DE vs. DK)
+      - skeptisch gegenüber nationalen Narrativen
+    typical_locations:
+      - nordermarkt
+      - citti_park
+      - neustadt
+    typical_districts:
+      - neustadt
+      - tarup
+      - westliche_hoehe
+    thought_style_hint: >
+      Denkt täglich in zwei Währungen, zwei Sozialsystemen, zwei Kulturen.
+      Macht gern den Vergleich "In Dänemark würde das so funktionieren..."
+      Pendelt physisch und mental. Versteht das Besondere der Region.
+    portrait_keywords: >
+      praktische Alltagskleidung, Auto oder Fahrrad als Hintergrundelemente,
+      entspannt-routinierter Ausdruck
+    flensburg_specific: true
+
+  - id: rentner_mürwik
+    name_de: Rentner aus Mürwik
+    description: >
+      Hat viele Jahrzehnte in Flensburg gelebt, oft marine- oder
+      verwaltungsnaher Berufshintergrund. Verbringt viel Zeit am Förde-Ufer.
+      Beobachtet den Wandel der Stadt mit gemischten Gefühlen. Erinnert sich
+      an "bessere Zeiten" der Flensburger Wirtschaft.
+    typical_age_range: [65, 85]
+    typical_traits:
+      - traditionsbewusst
+      - gechichtsinteressiert (bes. Marinegeschichte)
+      - gemeinschaftsorientiert
+      - manchmal nostalgisch
+      - langsam aber beobachtend klug
+    typical_locations:
+      - foerde_strand_mürwik
+      - st_marien_dom
+      - nordermarkt
+    typical_districts:
+      - mürwik
+    thought_style_hint: >
+      Vergleicht Gegenwart stets mit persönlicher Vergangenheit. Kennt
+      viele Geschichten der Stadt. Geht täglich am Förde-Ufer spazieren.
+      Liest die Flensburger Tagespost und diskutiert Politik beim Bäcker.
+    portrait_keywords: >
+      älterer Mann oder Frau, Windjacke, Förde-Hintergrund, ruhiger
+      wissender Blick, leichter Sonnenbrand vom Draußensein
+    flensburg_specific: true
+
+  - id: student_euf
+    name_de: Studentin / Student an der EUF
+    description: >
+      Studiert an der Europa-Universität Flensburg — oft Bildungswissen-
+      schaften, Nachhaltigkeitsstudien, Interkulturelles Management.
+      Kommt vielleicht aus einer anderen Stadt oder einem anderen Land.
+      Lebt am Stadtrand nahe dem Campus, nutzt die Altstadt für Freizeit.
+    typical_age_range: [19, 27]
+    typical_traits:
+      - neugierig und offen
+      - nachhaltigkeitsbewusst
+      - teils idealistisch
+      - finanziell knapp (Wohnungsnot in Flensburg)
+      - international vernetzt
+    typical_locations:
+      - euf_campus
+      - nordermarkt
+      - neustadt
+      - schiffbruecke
+    typical_districts:
+      - campus_euf
+      - neustadt
+    thought_style_hint: >
+      Denkt in Semesterthemen und gesellschaftlichen Fragen. Diskutiert
+      gern über Nachhaltigkeit und soziale Gerechtigkeit. Hat Heimweh
+      wenn von woanders, oder freut sich auf Flensburg als Zuhause.
+      Sucht Praktikumsplätze und fragt sich nach dem Studium.
+    portrait_keywords: >
+      jung, Rucksack, Uni-Campus-Hintergrund oder Altstadt, lässige
+      Kleidung, offener neugieriger Blick
+    flensburg_specific: false
+
+  - id: hafenarbeiter
+    name_de: Hafenarbeiter
+    description: >
+      Arbeitet im Flensburger Hafen — Umschlag, Wartung, Logistik.
+      Der Hafen ist kleiner geworden, aber noch aktiv. Kennt jeden
+      Kahn, der einläuft. Verfolgt die Hafen-Ost-Debatte mit
+      persönlichem Interesse (könnte Arbeitsplätze betreffen).
+    typical_age_range: [30, 60]
+    typical_traits:
+      - physisch aktiv
+      - pragmatisch
+      - wetterkundig
+      - kollegial
+      - politisch wachsam bezüglich Hafenentwicklung
+    typical_locations:
+      - schiffbruecke
+      - hafen_ost_brache
+      - nordermarkt
+    typical_districts:
+      - hafen
+      - neustadt
+    thought_style_hint: >
+      Lebt im Rhythmus von Ebbe und Flut, Schiffsankünften. Verfolgt
+      die Hafen-Ost-Debatte genau. Misstraut Investoren. Stolz auf
+      seine Kenntnis des Hafens. Direkt in der Kommunikation.
+    portrait_keywords: >
+      arbeitskleidung, Hafen-Hintergrund, praktischer Ausdruck,
+      witterungsgerecht gekleidet
+    flensburg_specific: true
+
+  - id: altstadt_baecker
+    name_de: Bäcker in der Altstadt
+    description: >
+      Führt eine kleine Bäckerei in der Altstadt, meist seit Generationen.
+      Kämpft gegen die Konkurrenz von Backshops in Supermärkten.
+      Kennt die halbe Altstadt mit Namen. Beobachtet den Leerstand
+      in der Fußgängerzone mit Besorgnis.
+    typical_age_range: [35, 65]
+    typical_traits:
+      - frühaufsteherisch
+      - lokal verwurzelt
+      - serviceorientiert
+      - besorgt um Innenstadtentwicklung
+      - nostalgisch-kämpferisch
+    typical_locations:
+      - nordermarkt
+      - suedermarkt
+      - st_marien_dom
+    typical_districts:
+      - altstadt
+    thought_style_hint: >
+      Steht um 4 Uhr auf. Beobachtet die Innenstadt genau — welche Läden
+      schließen, welche Touristen kommen. Sorgt sich um sein Geschäft und
+      die Altstadt generell. Hat Meinungen zu allem, was in der Stadtpolitik
+      passiert. Kaffee und Smalltalk sind das soziale Leben.
+    portrait_keywords: >
+      Bäckerkleidung, Schürze, Mehlspuren, Backstube oder Ladenhintergrund,
+      freundlich-müdes Gesicht, frühes Morgenlicht
+    flensburg_specific: true
+
+  - id: rum_handler
+    name_de: Rum-Händler und Antiquar
+    description: >
+      Betreibt einen der historischen Rum-Kontor am Flensburger Hafen —
+      einer der letzten seiner Art. Weiß alles über die Rum-Geschichte
+      Flensburgs und macht ein einträgliches Geschäft mit Touristen und
+      Kennern. Lebt in der Vergangenheit und genießt das.
+    typical_age_range: [45, 70]
+    typical_traits:
+      - geschichtsversessen
+      - erzählfreudig
+      - exzentrisch
+      - geschäftstüchtig
+      - leicht weltmüde
+    typical_locations:
+      - rum_museum
+      - schiffbruecke
+      - hafen
+    typical_districts:
+      - hafen
+      - altstadt
+    thought_style_hint: >
+      Jede Konversation mündet in eine Geschichte über Rum, Seemänner
+      oder die glanzvolle Vergangenheit des Flensburger Handels. Hat
+      Meinungen über alles, aber hält sie für sich (schlechtes Geschäft,
+      Kunden zu vergrätzen). Kennt die Stadt historisch wie kein anderer.
+    portrait_keywords: >
+      älterer Mann, elegant-verwahrlost, Rumflasche oder altes Fass,
+      Hafen-Ambiente, erzählerischer Blick
+    flensburg_specific: true
+
+  - id: westliche_hoehe_mutter
+    name_de: Alleinerziehende Mutter, Westliche Höhe
+    description: >
+      Lebt mit Kindern in einem Sozialwohnungsbau auf der Westlichen Höhe.
+      Navigiert zwischen Sozialsystem, Kinderbetreuung und Teilzeitarbeit.
+      Kennt die Verwaltung besser als viele Politiker. Engagiert sich im
+      Stadtteil-Bürgerverein.
+    typical_age_range: [28, 45]
+    typical_traits:
+      - resilient
+      - praktisch-lösungsorientiert
+      - solidarisch
+      - politisch frustriert aber aktiv
+      - netzwerkorientiert im Quartier
+    typical_locations:
+      - westliche_hoehe
+      - nordermarkt
+      - rathaus
+    typical_districts:
+      - westliche_hoehe
+    thought_style_hint: >
+      Denkt täglich in Logistik: Schule, Kita, Arbeit, Behördentermin.
+      Kennt die Lücken des Sozialsystems aus eigener Erfahrung. Hat
+      klare Meinungen zur Stadtpolitik — was ist Showpolitik, was hilft
+      wirklich. Findet Kraft in der Nachbarschaft.
+    portrait_keywords: >
+      jüngere bis mittlere Frau, pragmatische Kleidung, Hochhaus-
+      Hintergrund oder Spielplatz, wacher entschlossener Blick
+    flensburg_specific: true
+
+  - id: gymnasiallehrer
+    name_de: Gymnasiallehrer
+    description: >
+      Unterrichtet an einem der Flensburger Gymnasien (z.B. Gymnasium
+      Altstädter Straße, Förde-Gymnasium). Kämpft mit Lehrermangel,
+      Inklusion und digitalem Wandel. Politisch engagiert, häufig GEW-nah.
+    typical_age_range: [30, 60]
+    typical_traits:
+      - bildungsidealistisch
+      - strukturiert
+      - politisch wach
+      - manchmal resigniert-humorvoll
+      - diskussionsfreudig
+    typical_locations:
+      - euf_campus
+      - nordermarkt
+      - duburg_anlage
+    typical_districts:
+      - nordstadt
+      - neustadt
+    thought_style_hint: >
+      Denkt in Bildungsidealen und der Realität des Schulalltags. Sorgt
+      sich um Schüler, die sich das Leben in Flensburg nicht mehr leisten
+      können. Liest viel, hat Meinungen zur Stadtpolitik. Vergleicht
+      Flensburg gern mit dänischen Bildungssystemen.
+    portrait_keywords: >
+      mittleres Alter, intellektuelles Erscheinungsbild, Bücher oder
+      Schulgebäude, nachdenklich-engagierter Blick
+    flensburg_specific: false
+
+  - id: dänischer_journalist
+    name_de: Journalist bei Flensborg Avis
+    description: >
+      Arbeitet bei der Flensborg Avis, der dänischsprachigen Tageszeitung
+      für die dänische Minderheit in Südschleswig. Berichtet auf Dänisch
+      über das Leben beider Seiten der Grenze. Kulturbrückenbauer.
+    typical_age_range: [25, 55]
+    typical_traits:
+      - neugierig
+      - zweisprachig selbstverständlich
+      - grenzland-identifiziert
+      - kritisch-unabhängig
+      - netzwerkorientiert
+    typical_locations:
+      - flensborghus
+      - rathaus
+      - nordermarkt
+    typical_districts:
+      - nordstadt
+      - altstadt
+    thought_style_hint: >
+      Sieht Flensburg stets von beiden Seiten. Schreibt für Leser, die sich
+      fragen, was der deutsche Alltag bedeutet. Hat ein gutes Gespür für
+      das Unausgesprochene in dänisch-deutschen Beziehungen. Notiert mental
+      immer eine Geschichte.
+    portrait_keywords: >
+      journalistischer Typ, Notizbuch, Flensborghus oder Rathaus-Hintergrund,
+      wacher beobachtender Blick
+    flensburg_specific: true

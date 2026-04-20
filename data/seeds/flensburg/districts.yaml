@@ -1,0 +1,107 @@
+# Flensburg — Stadtteile (Bezirke)
+# Basis für die Tile-Map und die Herkunft der Bewohner.
+# tile_type bestimmt das visuelle Erscheinungsbild und verfügbare Aktionen.
+
+districts:
+  - id: altstadt
+    name: Altstadt
+    tile_type: altstadt
+    population_density: hoch
+    character: historisch, touristisch, lebendig
+    description: >
+      Das älteste Viertel Flensburgs rund um den Nordermarkt und die Große Straße.
+      Mittelalterliche Kaufmannshöfe (Höfe), enge Gassen, die Marienkirche.
+      Heute: Cafés, Boutiquen, Wochenmärkte, aber auch zunehmender Leerstand.
+      Hier trifft sich die Stadt — auf dem Nordermarkt, im Wasserturm-Bereich,
+      an der Schiffbrücke.
+    is_danish_influence: false
+
+  - id: neustadt
+    name: Neustadt
+    tile_type: wohngebiet
+    population_density: hoch
+    character: gründerzeitlich, urban, gemischt
+    description: >
+      Gründerzeitviertel südlich der Altstadt, Ende des 19. Jahrhunderts gebaut.
+      Dichte Bebauung, viele Mieter, Döner-Läden neben Bio-Supermärkten.
+      Beliebt bei Studierenden und jungen Familien. Soziale Durchmischung.
+    is_danish_influence: false
+
+  - id: nordstadt
+    name: Nordstadt
+    tile_type: wohngebiet
+    population_density: mittel
+    character: ruhig, bildungsbürgerlich, dänisch geprägt
+    description: >
+      Nordöstlich der Altstadt, mit dem Flensborghus (Zentrum der dänischen
+      Minderheit) und dem Deutschen Haus. Villenviertel, Einfamilienhäuser.
+      Hier leben viele Mitglieder der dänischen Minderheit; dänische Schulen
+      und Kindergärten prägen das Viertel.
+    is_danish_influence: true
+
+  - id: mürwik
+    name: Mürwik
+    tile_type: hafen
+    population_density: mittel
+    character: meeresah, maritim, ruhig, wohlhabend
+    description: >
+      Östlichster Stadtteil am Ufer der Förde. Einst Marine-Stützpunkt
+      (hier unterzeichnete Dönitz 1945 die Kapitulation). Heute: Einfamilienhäuser,
+      die Marineschule Mürwik ("rotes Schloss"), Ausblick auf die Förde.
+      Ruhig, grün, beliebt bei Familien und Rentnern.
+    is_danish_influence: false
+
+  - id: westliche_hoehe
+    name: Westliche Höhe
+    tile_type: wohngebiet
+    population_density: hoch
+    character: Plattenbau, soziale Brennpunkte, Multikulturell
+    description: >
+      Größtes Wohngebiet Flensburgs, hoch über der Innenstadt. In den 1960ern
+      und 70ern gebaut: Plattenbauten, Hochhäuser, Sozialwohnungen. Heute viele
+      Familien mit Migrationshintergrund, hohe Arbeitslosigkeit, aber auch starke
+      Nachbarschaftsstrukturen. Der Aktivist-Bürgerverein ist sehr aktiv.
+    is_danish_influence: false
+
+  - id: tarup
+    name: Tarup
+    tile_type: wohngebiet
+    population_density: niedrig
+    character: Einfamilienhäuser, ruhig, Einkaufszentrum
+    description: >
+      Ruhiger Vorort im Westen. Einfamilienhäuser, das Citti-Park-Einkaufszentrum.
+      Typischer Flensburger Mittelstand. Das Förde-Gymnasium liegt hier.
+    is_danish_influence: false
+
+  - id: hafen
+    name: Hafen / Schiffbrücke
+    tile_type: hafen
+    population_density: niedrig
+    character: touristisch, maritime Atmosphäre, Gastronomie
+    description: >
+      Das Herzstück der Stadt: die Hafenpromenade mit dem historischen Holzkai,
+      Rumlagern und der Dampferanlegestelle. Restaurants, Bars, das Schifffahrtsmuseum.
+      Im Sommer vollgepackt mit Touristen und Seglern.
+    is_danish_influence: false
+
+  - id: campus_euf
+    name: Campus Europa-Universität
+    tile_type: campus
+    population_density: mittel
+    character: international, akademisch, jung
+    description: >
+      Der Campus der Europa-Universität Flensburg (EUF) am südlichen Stadtrand.
+      Etwa 7.000 Studierende, viele aus Dänemark, Skandinavien, weltweit.
+      Nachhaltigkeitsfokus — Klimaneutralität bis 2030 angestrebt.
+    is_danish_influence: false
+
+  - id: fruerlund
+    name: Fruerlund
+    tile_type: wohngebiet
+    population_density: mittel
+    character: Arbeiterquartier, dänische Schule, Gemeinschaft
+    description: >
+      Quartier im Norden der Stadt, geprägt von Nachkriegsbauten und
+      dänischer Gemeinschaftsinfrastruktur. Hier gibt es eine der
+      größten dänischen Schulen. Viele Handwerker und Arbeiter wohnen hier.
+    is_danish_influence: true

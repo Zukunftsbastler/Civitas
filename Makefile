@@ -40,11 +40,21 @@ stop-ml:  ## Native ML-Services stoppen
 
 # ── Dev-Loop ─────────────────────────────────────────────────────────
 
+.PHONY: install-gateway
+install-gateway:  ## Node-Abhängigkeiten für Gateway installieren
+	cd services/gateway && npm install
+
 .PHONY: dev
 dev:  ## Alle Python-Services im Dev-Modus starten (Hot-Reload)
 	@echo "Starting Simworld, Chronicler, Godmode, Observer, ..."
-	@echo "(implementation kommt ab Milestone M0-03)"
-	@exit 1
+	@echo "(vollständige Implementierung ab M1)"
+	uvicorn civitas_simworld.app:app --port 8001 --reload &
+	uvicorn civitas_observer.app:app --port 8003 --reload &
+	cd services/gateway && npm run dev
+
+.PHONY: nats-setup
+nats-setup:  ## NATS JetStream-Streams anlegen (benötigt laufenden NATS)
+	uv run python infrastructure/scripts/setup_nats.py
 
 .PHONY: format
 format:  ## Code formatieren (ruff)
@@ -66,6 +76,10 @@ test:  ## Alle Tests laufen lassen (schnell, ohne integration)
 .PHONY: test-integration
 test-integration:  ## Integration-Tests (benötigen laufende Infra)
 	uv run pytest -m "integration"
+
+.PHONY: test-e2e
+test-e2e:  ## End-to-End-Tests (benötigen vollständig laufende Infra + Services)
+	uv run pytest -m "integration" tests/e2e/
 
 .PHONY: test-cov
 test-cov:  ## Tests mit Coverage-Report

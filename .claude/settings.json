@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(git mv *)",
+      "Bash(docker info *)",
+      "Bash(open -a OrbStack)",
+      "Bash(open -a \"Docker\")",
+      "WebSearch",
+      "WebFetch(domain:www.flensburg.de)",
+      "WebFetch(domain:www.uni-flensburg.de)",
+      "WebFetch(domain:de.wikipedia.org)",
+      "WebFetch(domain:syfo.de)",
+      "WebFetch(domain:akopol.wordpress.com)",
+      "WebFetch(domain:hs-flensburg.de)",
+      "WebFetch(domain:www.museumsberg-flensburg.de)",
+      "WebFetch(domain:www.kirchenkreis-schleswig-flensburg.de)",
+      "WebFetch(domain:www.hwk-flensburg.de)",
+      "WebFetch(domain:www.nordschleswiger.dk)"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+# Flensburg — Schlüsselorte
+# Orte, an denen Bewohner Zeit verbringen, Entscheidungen treffen,
+# Begegnungen stattfinden. Basis für die ECS-Karte.
+
+locations:
+  # ── Institutionen ──────────────────────────────────────────────────
+  - id: rathaus
+    name: Rathaus Flensburg
+    district: altstadt
+    type: institution
+    description: >
+      Sitz der Stadtverwaltung und der Ratsversammlung. Backsteingotik,
+      historischer Sitzungssaal. Hier werden Stadtpolitik gemacht und
+      Bürgeranliegen entschieden. OB Geyer empfängt hier Bürger.
+    is_landmark: true
+
+  - id: kba
+    name: Kraftfahrt-Bundesamt (KBA)
+    district: tarup
+    type: institution
+    description: >
+      Bundesbehörde mit ca. 2.500 Mitarbeitern. Führt das zentrale
+      Fahrzeugregister und den "Flensburger" (Fahreignungsregister).
+      Bekannter als Flensburg selbst bei vielen Deutschen.
+    is_landmark: true
+
+  - id: euf_campus
+    name: Europa-Universität Flensburg
+    district: campus_euf
+    type: institution
+    description: >
+      Universität mit besonderem Fokus auf Nachhaltigkeit, interkulturelle
+      Bildung und Grenzregionen. Ca. 7.000 Studierende, viele internationale.
+      Ziel: Klimaneutralität bis 2030.
+    is_landmark: true
+
+  - id: flensborghus
+    name: Flensborghus
+    district: nordstadt
+    type: cultural
+    description: >
+      Kulturzentrum der dänischen Minderheit. Konzerte, Vorträge, Theater,
+      Bibliothek. Sitz des Sydslesvigsk Forening (Südschleswigscher Verein).
+      Treffpunkt für Dänischstämmige aller Altersgruppen.
+    is_landmark: true
+
+  - id: malteser_krankenhaus
+    name: Malteser Krankenhaus St. Franziskus
+    district: nordstadt
+    type: institution
+    description: >
+      Eines der zwei großen Krankenhäuser Flensburgs. Notaufnahme,
+      Chirurgie, Geburtshilfe. Hier werden Flensburger geboren und
+      verabschiedet.
+    is_landmark: false
+
+  # ── Hafen & Wasser ─────────────────────────────────────────────────
+  - id: schiffbruecke
+    name: Schiffbrücke / Hafenpromenade
+    district: hafen
+    type: harbour
+    description: >
+      Die historische Hafenpromenade entlang des Altstadthafens. Alte
+      Rumlagerhäuser, Restaurants, die Dampferanlegestelle. Im Sommer
+      Treffpunkt für alle, im Herbst melancholisch-schön.
+    is_landmark: true
+
+  - id: hafen_ost_brache
+    name: Hafen Ost (Entwicklungsgebiet)
+    district: hafen
+    type: commercial
+    description: >
+      Ehemalige Werft- und Industriefläche östlich des Hafens. Seit Jahren
+      Gegenstand politischer Debatte: Wohnbau? Gewerbe? Kultur? OB Geyer
+      will "den gordischen Knoten durchschlagen". Leere Hallen, Wildwuchs,
+      gelegentlich Kunstprojekte.
+    is_landmark: false
+
+  - id: foerde_strand_mürwik
+    name: Förde-Ufer Mürwik
+    district: mürwik
+    type: nature
+    description: >
+      Ruhiges Förde-Ufer im Osten. Kieselstrand, Segler, Fischerboote.
+      Abendlicher Treffpunkt für Mürwiker Bewohner. Blick auf dänische
+      Küste bei klarem Wetter.
+    is_landmark: false
+
+  # ── Öffentliche Plätze ─────────────────────────────────────────────
+  - id: nordermarkt
+    name: Nordermarkt
+    district: altstadt
+    type: public
+    description: >
+      Historischer Marktplatz im Herzen der Altstadt. Wochenmarkt
+      dienstags und freitags. Brunnen, Bänke, flankiert von Kaufmannshöfen.
+      Hier treffen sich alle gesellschaftlichen Schichten.
+    is_landmark: true
+
+  - id: suedermarkt
+    name: Südermarkt
+    district: altstadt
+    type: public
+    description: >
+      Der zweite große Platz der Altstadt mit dem Dom St. Marien.
+      Weihnachtsmarkt im Advent. Zugang zum Holm-Viertel mit kleinen
+      Fischerhäusern — eines der fotogensten Quartiere Schleswig-Holsteins.
+    is_landmark: true
+
+  - id: duburg_anlage
+    name: Duburg-Anlage / Duburg-Turm
+    district: nordstadt
+    type: nature
+    description: >
+      Parkanlage mit Überresten der mittelalterlichen Duburg. Hoher
+      Turm mit Aussicht über Förde und Stadt. Beliebtes Naherholungsziel.
+      Symbol der Stadt — auf dem Stadtwappen abgebildet.
+    is_landmark: true
+
+  # ── Wirtschaft & Alltag ───────────────────────────────────────────
+  - id: brauerei
+    name: Flensburger Brauerei
+    district: nordstadt
+    type: commercial
+    description: >
+      Die Flensburger Brauerei, gegründet 1888. Berühmt für ihre
+      Bügelverschluss-Flaschen ("Flens"). Ca. 350 Mitarbeiter.
+      Der Kühlturm prägt das Stadtbild. Führungen für Touristen.
+    is_landmark: true
+
+  - id: citti_park
+    name: Citti-Park Flensburg
+    district: tarup
+    type: commercial
+    description: >
+      Größtes Einkaufszentrum der Region. Ziel für dänische Einkaufstouristen
+      wegen günstigerer Preise (bes. Alkohol, Tabak). Wochenends stundenlange
+      Staus in Tarup.
+    is_landmark: false
+
+  - id: rum_museum
+    name: Rum-Kontor / Deutsches Rum-Museum
+    district: hafen
+    type: cultural
+    description: >
+      Flensburg war einst Europas größter Rum-Umschlagplatz. Das Museum
+      im alten Speicher erzählt die Geschichte. Heute noch mehrere
+      Rum-Händler mit historischen Fasslagern am Hafen.
+    is_landmark: false
+
+  # ── Bildung & Kultur ──────────────────────────────────────────────
+  - id: flensburg_museum
+    name: Museumsberg Flensburg
+    district: nordstadt
+    type: cultural
+    description: >
+      Stadtmuseum auf dem Museumsberg mit Blick auf die Förde. Sammlung
+      zur Stadtgeschichte, Jugendstil, Grenzgeschichte. Oft Sonderausstellungen
+      zu dänisch-deutschen Themen.
+    is_landmark: false
+
+  - id: st_marien_dom
+    name: Dom St. Marien
+    district: altstadt
+    type: religious
+    description: >
+      Backsteingotische Kirche aus dem 13. Jahrhundert. Das religiöse
+      Zentrum der evangelischen Gemeinde. Geläute bestimmt den Rhythmus
+      der Altstadt. Konzerte, Gottesdienste, Taufen.
+    is_landmark: true

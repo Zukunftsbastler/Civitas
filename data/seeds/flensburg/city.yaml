@@ -1,0 +1,47 @@
+# Flensburg — Stadt-Seed
+# Basismetadaten für die Simulation.
+# Start: Herbst 2026, nach der Kommunalwahl.
+
+city:
+  name: Flensburg
+  country: Deutschland
+  state: Schleswig-Holstein
+  population: 91500
+  founded: 1284  # erste urkundliche Erwähnung
+  coordinates: [54.7833, 9.4333]  # [lat, lon]
+  languages:
+    - Deutsch
+    - Dänisch  # ca. 20% der Bevölkerung, dänische Minderheit
+    - Niederdeutsch  # historisch, heute selten
+    - Sønderjysk  # dänischer Dialekt, ältere Generationen
+
+  special_features:
+    - "Grenznähe zu Dänemark (6 km bis zur Grenze)"
+    - "Dänische Minderheit (ca. 20% der Bevölkerung, SSW politisch aktiv)"
+    - "Flensburger Förde — langer Meeresarm der Ostsee, prägt Stadtbild"
+    - "Flensburger Brauerei — älteste noch produzierende Brauerei Deutschlands (seit 1888)"
+    - "Kraftfahrt-Bundesamt (KBA) — Bundesbehörde mit 2.500 Mitarbeitern"
+    - "Europa-Universität Flensburg — Fokus auf interkulturelle Bildung und Nachhaltigkeit"
+    - "Flensburger Rum — historische Rum-Tradition seit dem 18. Jahrhundert"
+    - "Punktesystem des KBA — umgangssprachlich 'Flensburg' für Verkehrssünder bundesweit bekannt"
+
+  current_tensions:
+    - "Hafen-Ost-Entwicklung: Brachfläche östlich des Altstadthafens, Streit zwischen Wohnbau, Gewerbe und Kulturnutzung"
+    - "Haushaltslage: Strukturelles Defizit, Schuldenlast über 400 Mio. Euro"
+    - "Innenstadt-Degradation: Leerstand in der Fußgängerzone, Konkurrenz durch Online-Handel"
+    - "Wohnungsmangel: Zu wenig bezahlbarer Wohnraum, besonders für Studierende"
+    - "Dänisch-deutsche Identitätsfragen: Schulen, Fördermittel, Sprachpolitik"
+    - "Klimaanpassung: Förde-Küstenschutz, Starkregen in Niederungen"
+    - "Integration: Zugewanderte aus dem Nahen Osten, Osteuropa, Asien"
+
+  economy_pillars:
+    - "Öffentlicher Dienst (KBA, Zoll, Stadtbehörden)"
+    - "Einzelhandel und Einkaufstourismus aus Dänemark"
+    - "Flensburger Brauerei (ca. 350 Mitarbeiter)"
+    - "Hochschulen (EUF + Hochschule Flensburg, ca. 9.000 Studierende)"
+    - "Hafenwirtschaft und maritimes Gewerbe"
+    - "Gesundheitswesen (Malteser Krankenhaus, Diako)"
+    - "Handwerk und mittelständisches Gewerbe"
+
+  start_season: Herbst
+  start_year: 2026

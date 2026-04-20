@@ -1,6 +1,0 @@
-bash
-
-chmod +x /home/claude/civitas/infrastructure/scripts/*.sh
-Ausgabe
-
-exit code 0
